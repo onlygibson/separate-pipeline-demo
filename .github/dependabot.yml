@@ -1,6 +1,6 @@
 version: 2
 updates:
-  # Python libraries in app/requirements.txt
+  # Python libraries in app/requirements.in (Dependabot regenerates the hashed requirements.txt)
   - package-ecosystem: "pip"
     directory: "/app"
     schedule:
